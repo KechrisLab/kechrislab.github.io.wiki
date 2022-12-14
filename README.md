@@ -93,7 +93,7 @@ Welcome to the KechrisLabWebsite wiki! Please find a ReadMe on how to make chang
         1. Go to contact>index.md
         2. click the « Edit this file » button 
         3. Make changes within the file. 
-        4. Commit change
+        4. Commit changes
 ## pictures
         1. Go to images
         2. Upload a new picture (png or jpg): mynewpicture.png
