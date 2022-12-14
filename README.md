@@ -36,12 +36,12 @@ HOW TO:
             - tools>index.md
             - contact>index.md
         2. looking at line 1-6 in each index file, change the number after order for each tab to be reordered. 1 being first tab on the left
----
-title: Tools
-nav:
-  order: 6
-  tooltip: Tools
----
+#---
+#title: Tools
+#nav:
+#  order: 6
+#  tooltip: Tools
+#---
         3. commit changes
 
 * Edit background/ research/courses 
@@ -69,11 +69,11 @@ nav:
         3. Create a new file
         4. name the file new-member.md
         5. paste the following content onto file:
----
-name: New Member
-image: images/newmember.jpg
-description: xxxxxxxx xx Student (20xx- , with xxx xxxxx)
----
+#---
+#name: New Member
+#image: images/newmember.jpg
+#description: xxxxxxxx xx Student (20xx- , with xxx xxxxx)
+#---
         6. Commit changes
 
 * Add a new tool:
@@ -85,13 +85,13 @@ description: xxxxxxxx xx Student (20xx- , with xxx xxxxx)
         1. go to _data>tools.yaml
         2. Click Edit this file
         3. Following the template add details about your new tool, the last line of description adds  a link into the description
-- title: NEW TOOL
-  subtitle: « language of implementation: implementer’s name » 
-  group: METABOLOMICS/TRASNCRIPTOMICS/TRANSCRIPTION FACTOR BINDING/etc…
-  image: images/newtool.png
-  description: TFEM(Transcription Factor Expectation Maximization). 
-			Detecting DNA regulatory motifs by incorporating positional trends in information content. 
-			[see Kechris et al., 2004](https://www.ncbi.nlm.nih.gov/pubmed/15239835) 
+#- title: NEW TOOL
+#  subtitle: « language of implementation: implementer’s name » 
+#  group: METABOLOMICS/TRASNCRIPTOMICS/TRANSCRIPTION FACTOR BINDING/etc…
+#  image: images/newtool.png
+#  description: TFEM(Transcription Factor Expectation Maximization). 
+#			Detecting DNA regulatory motifs by incorporating positional trends in information content. 
+#			[see Kechris et al., 2004](https://www.ncbi.nlm.nih.gov/pubmed/15239835) 
         4. Commit changes
 
 * Edit contact 
@@ -106,17 +106,17 @@ description: xxxxxxxx xx Student (20xx- , with xxx xxxxx)
         3. Commit changes
         4. Go to contact>index.md
         5. click the « Edit this file » button 
-        6. Go to line 10-13, in the following code. 
+        6. Go to line 10-13, in the following code. <br> 
 {%
   include figure.html
   image="images/KaterinaKechris2014-small.jpg"
   width = "25%"
-%}
-        4. change to
+%} <br>
+        4. change to <br>
 {%
   include figure.html
   image="images/mynewpicture.png"
   width = "25%"
-%}
+%} <br>
         5. commit changes
 
