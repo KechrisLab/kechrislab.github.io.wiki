@@ -1,6 +1,6 @@
 Welcome to the KechrisLabWebsite wiki! Please find a ReadMe on how to make changes on the website below:
 
-**HOW TO:**
+# HOW TO:
 
 # Edit Home Page
 ## lab title/description on home page
