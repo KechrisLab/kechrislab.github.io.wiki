@@ -89,6 +89,9 @@ Please find a ReadMe on how to make changes on the website below:
 			Detecting DNA regulatory motifs by incorporating positional trends in information content. 
 			[see Kechris et al., 2004](https://www.ncbi.nlm.nih.gov/pubmed/15239835) 
         4. Commit changes
+## change tool card size:
+1. go to tools/index.md
+2. for each tool group, change the attribute style (currently "large", used to be "small", "square" is also an option)
 
 # Edit contact 
 ## details
@@ -115,3 +118,10 @@ Please find a ReadMe on how to make changes on the website below:
           width = "25%"
         %}
         5. commit changes
+
+# Edit general website features
+## The size of the container for website content
+1. go to css/theme.scss 
+2. go to line "screen width" 
+3. change $page (currenty 1500px, used to be 900px)
+
