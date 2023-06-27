@@ -1,6 +1,6 @@
 Welcome to the KechrisLabWebsite wiki!
 
-Welcome to the KechrisLabWebsite wiki! Please find a ReadMe on how to make changes on the website below:
+Please find a ReadMe on how to make changes on the website below:
 
 # HOW TO:
 
