@@ -124,5 +124,6 @@ Please find a ReadMe on how to make changes on the website below:
 1. go to css/theme.scss 
 2. go to line "screen width" 
 3. change $page (currenty 1500px, used to be 900px)
-4. To change overall font, go to _styles/body.scss
+
+## To change overall font, go to css/body.scss
 
